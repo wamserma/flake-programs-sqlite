@@ -36318,5 +36318,35 @@
     "url": "/nixos/26.11-small/nixos-26.11beta343.1a6a034a01f0/nixexprs.tar.xz",
     "nixexprs_hash": "67b16e38db457f28c7df8622037357468bdd99f0f31931cabbcca6faae0f3de1",
     "programs_sqlite_hash": "0d097b2752ba974d57b8e91e54c5822acbd16dc597e4e0504062bc55f1f942ce"
+  },
+  "78cc855faf4382e44b781c23bf9f456b924ef0e2": {
+    "name": "nixos-27.05pre1131287.78cc855faf43",
+    "url": "/nixos/unstable/nixos-27.05pre1131287.78cc855faf43/nixexprs.tar.xz",
+    "nixexprs_hash": "f7c7c44876ebe5b8af814eae1a297c812cc4ecf7f5da87966023986ef7b0e6b2",
+    "programs_sqlite_hash": "33ba869624f18f24d7de7ac1d6e9d8679226c0801bdddde5c664834e53c5c62c"
+  },
+  "8ce6465c7afa9179ae4f6d785e1f06dc1a5a6862": {
+    "name": "nixos-26.11beta392.8ce6465c7afa",
+    "url": "/nixos/26.11/nixos-26.11beta392.8ce6465c7afa/nixexprs.tar.xz",
+    "nixexprs_hash": "e4db4128b507d82b5238d461c5cd70ff3a9ea9ee85f16812dc5b00ecf87744d7",
+    "programs_sqlite_hash": "2e50109e1aba44a03416a5f38a3c6afc022f7dd9d405072e23f5767a5afb9a16"
+  },
+  "eb477848b18c1376153a351fb087dd886213b889": {
+    "name": "nixos-27.05pre1132013.eb477848b18c",
+    "url": "/nixos/unstable-small/nixos-27.05pre1132013.eb477848b18c/nixexprs.tar.xz",
+    "nixexprs_hash": "d1a0a7f094612598d64c3bc35721f22d38af1e4c69fd02891d38471ec0af5f93",
+    "programs_sqlite_hash": "06d5365de0df8c06050314485026a707587d3d08295dc82ec0f089da225d2eec"
+  },
+  "b2af9429bfe9b95f6d76b5fc2788627978c5b4ff": {
+    "name": "nixos-26.05.15385.b2af9429bfe9",
+    "url": "/nixos/26.05-small/nixos-26.05.15385.b2af9429bfe9/nixexprs.tar.xz",
+    "nixexprs_hash": "fdb25d64ab899a337e2add6a6162c89913b179c551a7a6dc334b5424d4294d9c",
+    "programs_sqlite_hash": "4797db63289cc22bfde73518b42d475ac3a2223f2f3b8be250bdb14e712828ff"
+  },
+  "fd33cbc554eea069c5fbd63c3019c03cabfcdd44": {
+    "name": "nixos-26.11beta394.fd33cbc554ee",
+    "url": "/nixos/26.11-small/nixos-26.11beta394.fd33cbc554ee/nixexprs.tar.xz",
+    "nixexprs_hash": "bf2e90562f4d73ec790dcd0f0c77885857402136bae1a5e108d99dc9c9826272",
+    "programs_sqlite_hash": "e5505bc1b7e9fbcc7f8725509e8a7c712489e191e9b898d5c04ac559cc633ed3"
   }
 }
