@@ -42,21 +42,21 @@
     "programs_sqlite_hash": "3c1dcc07294ef2a6d6b7d47d9d2f4e6768708d6086c1dbccad6df1a5f6b65e79"
   },
   "26.05": {
-    "name": "nixos-26.05.15439.9aa1957a9779",
-    "url": "/nixos/26.05/nixos-26.05.15439.9aa1957a9779/nixexprs.tar.xz",
-    "nixexprs_hash": "fd10e36b8eac8e601bc2b7e5d90dcd48f4f5b7e4356890130969cef812c16bd3",
-    "programs_sqlite_hash": "1163bfa5e6085b1aa8c7b7dc7549f233aa08d0fba961f18819237aa98fcfd656"
+    "name": "nixos-26.05.15458.54a944dd593e",
+    "url": "/nixos/26.05-small/nixos-26.05.15458.54a944dd593e/nixexprs.tar.xz",
+    "nixexprs_hash": "03bf83fcf13d0966dc1e457dff5d0eec3b4265990e78385108a1f2dacc8722e8",
+    "programs_sqlite_hash": "932ca0b19f3bd73860a79b59dd2224c29c208d369733a5c77bdd3700fd08bf5a"
   },
   "26.11": {
-    "name": "nixos-26.11beta554.72cabe1762db",
-    "url": "/nixos/26.11-small/nixos-26.11beta554.72cabe1762db/nixexprs.tar.xz",
-    "nixexprs_hash": "1d868663db85dbfcd30592035c182559d95afe91a9993fcfbda1ece985dc3107",
-    "programs_sqlite_hash": "96c447365d5a9817bb06cc8e7a7b817ece10db67fbb3397206f28f82cab86f54"
+    "name": "nixos-26.11beta602.49c5cbf41f18",
+    "url": "/nixos/26.11-small/nixos-26.11beta602.49c5cbf41f18/nixexprs.tar.xz",
+    "nixexprs_hash": "86b58a7798f7c1ebcdd655f87256d721ecbcdc772bbf8f501733aa0e6d30bdab",
+    "programs_sqlite_hash": "e7e0faaa365179c7560755a64ddbc38286d9cc0a43ab45925e3b2bd885883896"
   },
   "27.05": {
-    "name": "nixos-27.05pre1132932.196da2b05cc7",
-    "url": "/nixos/unstable-small/nixos-27.05pre1132932.196da2b05cc7/nixexprs.tar.xz",
-    "nixexprs_hash": "fa3bec5a534360e64bd1f37f0867d20a1ae382f132c92d6ba39157a578ec51ee",
-    "programs_sqlite_hash": "5a5a8bfbb465d1ce383f09d9a5430b1906c6592485cec36bc80c1b17c4c0a678"
+    "name": "nixos-27.05pre1133059.38b4bf96a34a",
+    "url": "/nixos/unstable-small/nixos-27.05pre1133059.38b4bf96a34a/nixexprs.tar.xz",
+    "nixexprs_hash": "201e04c7f6faf2fc71b117fbc9d2c60a8a0ab2785ed03c9ae8c96c9df70282b0",
+    "programs_sqlite_hash": "9fac177631efc01b1068c96cdd515ed9144992bf118d8150a6ce9598a4437b28"
   }
 }
