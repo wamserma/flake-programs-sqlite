@@ -42,21 +42,21 @@
     "programs_sqlite_hash": "3c1dcc07294ef2a6d6b7d47d9d2f4e6768708d6086c1dbccad6df1a5f6b65e79"
   },
   "26.05": {
-    "name": "nixos-26.05.15458.54a944dd593e",
-    "url": "/nixos/26.05-small/nixos-26.05.15458.54a944dd593e/nixexprs.tar.xz",
-    "nixexprs_hash": "03bf83fcf13d0966dc1e457dff5d0eec3b4265990e78385108a1f2dacc8722e8",
-    "programs_sqlite_hash": "932ca0b19f3bd73860a79b59dd2224c29c208d369733a5c77bdd3700fd08bf5a"
+    "name": "nixos-26.05.15507.8f628f7919ee",
+    "url": "/nixos/26.05-small/nixos-26.05.15507.8f628f7919ee/nixexprs.tar.xz",
+    "nixexprs_hash": "1daa08c2705aa8e8842da318d6f775c8bff88bbb8b1fa04108b110b583533b40",
+    "programs_sqlite_hash": "fc9deb51629659cf3fa39f18b4e06601280713416ab03aaf61e0b03a8b98e3ef"
   },
   "26.11": {
-    "name": "nixos-26.11beta602.49c5cbf41f18",
-    "url": "/nixos/26.11-small/nixos-26.11beta602.49c5cbf41f18/nixexprs.tar.xz",
-    "nixexprs_hash": "86b58a7798f7c1ebcdd655f87256d721ecbcdc772bbf8f501733aa0e6d30bdab",
-    "programs_sqlite_hash": "e7e0faaa365179c7560755a64ddbc38286d9cc0a43ab45925e3b2bd885883896"
+    "name": "nixos-26.11beta677.b580fb4f2243",
+    "url": "/nixos/26.11-small/nixos-26.11beta677.b580fb4f2243/nixexprs.tar.xz",
+    "nixexprs_hash": "9304bfdd542075688212c9abf97fff5f62ed056fc536ae647d5ece2e0041f0ba",
+    "programs_sqlite_hash": "fdeda90c96d5b907100ff5831a2d36ca3d6b355e4e3cacbdf4486e1e113e9622"
   },
   "27.05": {
-    "name": "nixos-27.05pre1133059.38b4bf96a34a",
-    "url": "/nixos/unstable-small/nixos-27.05pre1133059.38b4bf96a34a/nixexprs.tar.xz",
-    "nixexprs_hash": "201e04c7f6faf2fc71b117fbc9d2c60a8a0ab2785ed03c9ae8c96c9df70282b0",
-    "programs_sqlite_hash": "9fac177631efc01b1068c96cdd515ed9144992bf118d8150a6ce9598a4437b28"
+    "name": "nixos-27.05pre1133810.478c8314389e",
+    "url": "/nixos/unstable-small/nixos-27.05pre1133810.478c8314389e/nixexprs.tar.xz",
+    "nixexprs_hash": "10a78e7eed44a247d595d71b67b79449ac81c2c0e09717e24e9d17646b75fa14",
+    "programs_sqlite_hash": "d7d3bad5a40ada6fd76b336798829ef0f4e84294f5bf8d2813019bfd761df7ad"
   }
 }
