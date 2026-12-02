@@ -42,21 +42,21 @@
     "programs_sqlite_hash": "3c1dcc07294ef2a6d6b7d47d9d2f4e6768708d6086c1dbccad6df1a5f6b65e79"
   },
   "26.05": {
-    "name": "nixos-26.05.15551.09e7513816f4",
-    "url": "/nixos/26.05-small/nixos-26.05.15551.09e7513816f4/nixexprs.tar.xz",
-    "nixexprs_hash": "690a1853c0cc42516b4421877610939f4adb73b72b40307831ff73bbeca44438",
-    "programs_sqlite_hash": "9b37871463de9adac6751fc093b83543c194e09cc3a57d679f41dd47f8b031da"
+    "name": "nixos-26.05.15573.443996469945",
+    "url": "/nixos/26.05-small/nixos-26.05.15573.443996469945/nixexprs.tar.xz",
+    "nixexprs_hash": "2a01bd1f80cb467325b46d1e46ae62365cf4336dff3b273582ed66c18d57096e",
+    "programs_sqlite_hash": "b2d68f74f73d75b27f5403934286d145fe88623012bd3bfdc56c2be13bb5e78f"
   },
   "26.11": {
-    "name": "nixos-26.11.745.5ae955e52466",
-    "url": "/nixos/26.11-small/nixos-26.11.745.5ae955e52466/nixexprs.tar.xz",
-    "nixexprs_hash": "c8c6946fe0e10b858e8fb14fd27ecd1e143192e8c3b8ba70bfeee4b9bba0c72b",
-    "programs_sqlite_hash": "69b55f7091c3fc2b7804e9c92ea7a856bb99bf15da139633ad18fa697eb83a78"
+    "name": "nixos-26.11.838.ddb397fda8b2",
+    "url": "/nixos/26.11/nixos-26.11.838.ddb397fda8b2/nixexprs.tar.xz",
+    "nixexprs_hash": "a46456efa878f80d6a6ac9705f969d3ce51e1d546f14767774ea60f90ca7684d",
+    "programs_sqlite_hash": "8bad33604d4280bac5ea0612130277687158ae70593c8dce5f4047b1c245bd68"
   },
   "27.05": {
-    "name": "nixos-27.05pre1134226.0dbf9a30f8b7",
-    "url": "/nixos/unstable-small/nixos-27.05pre1134226.0dbf9a30f8b7/nixexprs.tar.xz",
-    "nixexprs_hash": "3061daae7e70606592be2ad9e6e12de9f38261951ba80dc90810bfd3bd3c6236",
-    "programs_sqlite_hash": "02409a0d635152b83c7050b8e9d14824e4be9745469c72ac8d02ec872e7dcf1b"
+    "name": "nixos-27.05pre1134642.43844b09b231",
+    "url": "/nixos/unstable-small/nixos-27.05pre1134642.43844b09b231/nixexprs.tar.xz",
+    "nixexprs_hash": "76c7044911d80ef383f0fb9dfb4ce7481617a67b42a1562a2ea6396aa6184ed7",
+    "programs_sqlite_hash": "ce7d1cdbbd84396c36e7f6ccee007dc9ed94d767412b5c0cd544a1fc71ccde1f"
   }
 }
