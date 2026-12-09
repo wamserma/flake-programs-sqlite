@@ -42,21 +42,21 @@
     "programs_sqlite_hash": "3c1dcc07294ef2a6d6b7d47d9d2f4e6768708d6086c1dbccad6df1a5f6b65e79"
   },
   "26.05": {
-    "name": "nixos-26.05.15779.bdf5aa134c59",
-    "url": "/nixos/26.05-small/nixos-26.05.15779.bdf5aa134c59/nixexprs.tar.xz",
-    "nixexprs_hash": "4d4506ad29d0b625f57a6edeabea2155ffdf7219e1229da966f53efba7f3edb4",
-    "programs_sqlite_hash": "5995d04e248b404275cfbb2ca12d5510b97123a73854ab93939cf1df0400cb48"
+    "name": "nixos-26.05.15790.d61a98b17c97",
+    "url": "/nixos/26.05-small/nixos-26.05.15790.d61a98b17c97/nixexprs.tar.xz",
+    "nixexprs_hash": "637d429b5e351a5575f191eef3caa6d820cb785d81c76df4e0cc0f6b087c8a63",
+    "programs_sqlite_hash": "0959cfdcb3c566a4747a10425c466c1f012bfb47a3f4fad6a3142ab7a7456520"
   },
   "26.11": {
-    "name": "nixos-26.11.1696.26bb50ef2db6",
-    "url": "/nixos/26.11-small/nixos-26.11.1696.26bb50ef2db6/nixexprs.tar.xz",
-    "nixexprs_hash": "93ea7b7c08a9aee45b05f5a9cad659817af3cc29557abb171806f5b476a504ab",
-    "programs_sqlite_hash": "1f0f818c8ca371aef1d38679596cbf39e4e731023765faa69dfbdc430bcc74dc"
+    "name": "nixos-26.11.1748.6da8c6fb5be2",
+    "url": "/nixos/26.11-small/nixos-26.11.1748.6da8c6fb5be2/nixexprs.tar.xz",
+    "nixexprs_hash": "ad4b3ed4bb618e426f437905d39e299651559590cb8259ca47c7d8ec69743d38",
+    "programs_sqlite_hash": "41b06e936068bf24c4c82558f48eaee764cfb7916e0a16da2cd7636c0e4a1b7a"
   },
   "27.05": {
-    "name": "nixos-27.05pre1138776.9aa2ed1cc2cd",
-    "url": "/nixos/unstable-small/nixos-27.05pre1138776.9aa2ed1cc2cd/nixexprs.tar.xz",
-    "nixexprs_hash": "eb053a3891db6dc6272ae2967a21a48745683716027fa1d78db5f92e256fada8",
-    "programs_sqlite_hash": "4549e75df36f15fe31cfdae4eacef05241afa80b5d74b1abef8e89ee5dede803"
+    "name": "nixos-27.05pre1138996.76e5f03029df",
+    "url": "/nixos/unstable-small/nixos-27.05pre1138996.76e5f03029df/nixexprs.tar.xz",
+    "nixexprs_hash": "b6a470507e7cca434cf0814439ce437f80ddd1491d8b4459da821e834f65d107",
+    "programs_sqlite_hash": "0a45aa3379cec82fd3d15991fcc76d69ddbb80a637979236e84d79ec7829e791"
   }
 }
