@@ -42,21 +42,21 @@
     "programs_sqlite_hash": "3c1dcc07294ef2a6d6b7d47d9d2f4e6768708d6086c1dbccad6df1a5f6b65e79"
   },
   "26.05": {
-    "name": "nixos-26.05.16147.048a61b1bf7f",
-    "url": "/nixos/26.05/nixos-26.05.16147.048a61b1bf7f/nixexprs.tar.xz",
-    "nixexprs_hash": "3b0ac94355027ba5a9be6db21c4f1168c69ab89f7db47f0876e0925d23b25773",
-    "programs_sqlite_hash": "0c47ae6e39e47c8582dfc98d9ec2dd4ebf2803d107dfcd1ab15fbe5bc576501f"
+    "name": "nixos-26.05.16177.c2ebc175d904",
+    "url": "/nixos/26.05-small/nixos-26.05.16177.c2ebc175d904/nixexprs.tar.xz",
+    "nixexprs_hash": "f9c3c3589f32393ce6c6f1867fcf1ceac8c42f1c1dd2f92016736ed1271103a0",
+    "programs_sqlite_hash": "366ac045818bf366edc93df99f8a65728b6c77cc30cc0ea2ec6c5a0190c94c50"
   },
   "26.11": {
-    "name": "nixos-26.11.3048.458eea23fac6",
-    "url": "/nixos/26.11/nixos-26.11.3048.458eea23fac6/nixexprs.tar.xz",
-    "nixexprs_hash": "afd2ff36e6b0d74613353821aebbb108aa0412a1c858c4bf0ca5fded8037086c",
-    "programs_sqlite_hash": "0256563560e53b2aa4ac87e02d046b32a68f34b6acc7d5ed977fbee229f2cfc3"
+    "name": "nixos-26.11.3109.2e0fad7ab0a6",
+    "url": "/nixos/26.11-small/nixos-26.11.3109.2e0fad7ab0a6/nixexprs.tar.xz",
+    "nixexprs_hash": "b889c66d9d29d663bb3410d0091195c531168a8a7344bf81ae26bce5aba9c988",
+    "programs_sqlite_hash": "5fa3c58e6a9ceca9395c1da33e94798ee9f01c98a0a6cbc1645d4f38913daac7"
   },
   "27.05": {
-    "name": "nixos-27.05pre1145491.65f9a5f6d425",
-    "url": "/nixos/unstable-small/nixos-27.05pre1145491.65f9a5f6d425/nixexprs.tar.xz",
-    "nixexprs_hash": "613c1d8f523a39bcec5782fbf93308c340db7295e61c5c8f52f60e37e047a2d3",
-    "programs_sqlite_hash": "a7bb825e851d75bafc101b209fa93e3f25b139fc5e3d5c119e1c9f2439031079"
+    "name": "nixos-27.05pre1145759.02d6891dacf9",
+    "url": "/nixos/unstable-small/nixos-27.05pre1145759.02d6891dacf9/nixexprs.tar.xz",
+    "nixexprs_hash": "9ba417e88c0aac22a52f5a59af1de1c55880d1f5e8842e785c575be6b5bb6088",
+    "programs_sqlite_hash": "f7b0665309127498d8bac53184eb63556d7fb28026bb59cd7cadedd86fe22840"
   }
 }
