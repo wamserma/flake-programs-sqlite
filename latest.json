@@ -42,21 +42,21 @@
     "programs_sqlite_hash": "3c1dcc07294ef2a6d6b7d47d9d2f4e6768708d6086c1dbccad6df1a5f6b65e79"
   },
   "26.05": {
-    "name": "nixos-26.05.16177.c2ebc175d904",
-    "url": "/nixos/26.05-small/nixos-26.05.16177.c2ebc175d904/nixexprs.tar.xz",
-    "nixexprs_hash": "f9c3c3589f32393ce6c6f1867fcf1ceac8c42f1c1dd2f92016736ed1271103a0",
-    "programs_sqlite_hash": "366ac045818bf366edc93df99f8a65728b6c77cc30cc0ea2ec6c5a0190c94c50"
+    "name": "nixos-26.05.16184.b0d2254668e0",
+    "url": "/nixos/26.05-small/nixos-26.05.16184.b0d2254668e0/nixexprs.tar.xz",
+    "nixexprs_hash": "01a02262a32fdd954d75c2e0aa6af16ec4984067dc880e07cc63e56260caa8b9",
+    "programs_sqlite_hash": "aad1c547af887c1e21f42c2a800ccbbe3050a0e0347eefa928f1ce22c1c27abc"
   },
   "26.11": {
-    "name": "nixos-26.11.3109.2e0fad7ab0a6",
-    "url": "/nixos/26.11-small/nixos-26.11.3109.2e0fad7ab0a6/nixexprs.tar.xz",
-    "nixexprs_hash": "b889c66d9d29d663bb3410d0091195c531168a8a7344bf81ae26bce5aba9c988",
-    "programs_sqlite_hash": "5fa3c58e6a9ceca9395c1da33e94798ee9f01c98a0a6cbc1645d4f38913daac7"
+    "name": "nixos-26.11.3168.b04b446c61e3",
+    "url": "/nixos/26.11-small/nixos-26.11.3168.b04b446c61e3/nixexprs.tar.xz",
+    "nixexprs_hash": "3fbbf8bb35f56a8056b791e80de50a378261de1d12b9d973eab0485f276809a7",
+    "programs_sqlite_hash": "4578f1d2ecbdc434f48dbce04c7752c0b6c0ba2dd7f7c02697febca11ff2eaa5"
   },
   "27.05": {
-    "name": "nixos-27.05pre1145759.02d6891dacf9",
-    "url": "/nixos/unstable-small/nixos-27.05pre1145759.02d6891dacf9/nixexprs.tar.xz",
-    "nixexprs_hash": "9ba417e88c0aac22a52f5a59af1de1c55880d1f5e8842e785c575be6b5bb6088",
-    "programs_sqlite_hash": "f7b0665309127498d8bac53184eb63556d7fb28026bb59cd7cadedd86fe22840"
+    "name": "nixos-27.05pre1145975.bb7d2164ce13",
+    "url": "/nixos/unstable-small/nixos-27.05pre1145975.bb7d2164ce13/nixexprs.tar.xz",
+    "nixexprs_hash": "4b625fc7470209ed1946981b21abfb11387a837b5008b833e9c333ed961094c7",
+    "programs_sqlite_hash": "9366d60754b611fd79acc1035e455c1be037e65ffbe2e97a499ccb293fe33384"
   }
 }
