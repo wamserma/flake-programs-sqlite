@@ -42,21 +42,21 @@
     "programs_sqlite_hash": "3c1dcc07294ef2a6d6b7d47d9d2f4e6768708d6086c1dbccad6df1a5f6b65e79"
   },
   "26.05": {
-    "name": "nixos-26.05.16188.9412c2842aee",
-    "url": "/nixos/26.05/nixos-26.05.16188.9412c2842aee/nixexprs.tar.xz",
-    "nixexprs_hash": "f2061ca34114d9751a336e33338fabd926f30aaa4c10162e7621c7f9f412cff2",
-    "programs_sqlite_hash": "3bf50deda3709f55687f469c6ac27d313859d5cd3ea1bc5112b7942e696c2567"
+    "name": "nixos-26.05.16196.e2f7c39b04b4",
+    "url": "/nixos/26.05-small/nixos-26.05.16196.e2f7c39b04b4/nixexprs.tar.xz",
+    "nixexprs_hash": "4fc93a9579a5e8be40e75c70bcca93b4695d219bf03ea9b4e6b5fb6ee14b40ab",
+    "programs_sqlite_hash": "cd8ebfad1867e70e1e864e64379169ae187127cdbd4d42d53f9d1cdc610f639a"
   },
   "26.11": {
-    "name": "nixos-26.11.3187.cc373c648e45",
-    "url": "/nixos/26.11-small/nixos-26.11.3187.cc373c648e45/nixexprs.tar.xz",
-    "nixexprs_hash": "5d6f1f193d1e9446d389d3d48356700d15bf83e40063b393f66339ac754ff4f5",
-    "programs_sqlite_hash": "d6d307078470dbf3bb7095569a172d9da0bad3024fc8fe696948e03d8b1c8c1c"
+    "name": "nixos-26.11.3221.1fbe61b5b277",
+    "url": "/nixos/26.11/nixos-26.11.3221.1fbe61b5b277/nixexprs.tar.xz",
+    "nixexprs_hash": "5ee57b72b7c5e67542625664dbe9070917192a8cd363c95e3fa37df7da7e617a",
+    "programs_sqlite_hash": "6e0d19ef68cec47b7647efdf4599bf80b99d26237b92a02ecafc74295225f6a9"
   },
   "27.05": {
-    "name": "nixos-27.05pre1146754.728ba4f035f2",
-    "url": "/nixos/unstable-small/nixos-27.05pre1146754.728ba4f035f2/nixexprs.tar.xz",
-    "nixexprs_hash": "681f2d990487e1abd1a9f3c38efe22866d69c142b6735869e4e6e1c565439cc3",
-    "programs_sqlite_hash": "62f9ddf491b8c6f9d32b33cff4953e6725bd9936cbab17886c9e43bdcf814f04"
+    "name": "nixos-27.05pre1146866.60de194ac424",
+    "url": "/nixos/unstable-small/nixos-27.05pre1146866.60de194ac424/nixexprs.tar.xz",
+    "nixexprs_hash": "a7d33aef27f588fee16f7503eb9dbdc3753752cf58de4c4bd3cac7f66dd25149",
+    "programs_sqlite_hash": "ff6c73215e273b630648c30842dd7ee17884806fc94899e219fbe0f382ddeb81"
   }
 }
