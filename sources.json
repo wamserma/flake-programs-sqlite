@@ -37217,16 +37217,30 @@
     "nixexprs_hash": "5d6f1f193d1e9446d389d3d48356700d15bf83e40063b393f66339ac754ff4f5",
     "programs_sqlite_hash": "d6d307078470dbf3bb7095569a172d9da0bad3024fc8fe696948e03d8b1c8c1c"
   },
-  "9412c2842aee838d1bcee360844529da829c1c21": {
-    "name": "nixos-26.05.16188.9412c2842aee",
-    "url": "/nixos/26.05-small/nixos-26.05.16188.9412c2842aee/nixexprs.tar.xz",
-    "nixexprs_hash": "12407aa911e9862887551698d7b47e053e9a8219a692dd6ca4b48c67219b87f7",
-    "programs_sqlite_hash": "edb6dacf514786bf5c3e79ebf94d439d637b5a8c0111075f48eb7eb1d05822d2"
-  },
+  "9412c2842aee838d1bcee360844529da829c1c21": [
+    {
+      "name": "nixos-26.05.16188.9412c2842aee",
+      "url": "/nixos/26.05-small/nixos-26.05.16188.9412c2842aee/nixexprs.tar.xz",
+      "nixexprs_hash": "12407aa911e9862887551698d7b47e053e9a8219a692dd6ca4b48c67219b87f7",
+      "programs_sqlite_hash": "edb6dacf514786bf5c3e79ebf94d439d637b5a8c0111075f48eb7eb1d05822d2"
+    },
+    {
+      "name": "nixos-26.05.16188.9412c2842aee",
+      "url": "/nixos/26.05/nixos-26.05.16188.9412c2842aee/nixexprs.tar.xz",
+      "nixexprs_hash": "f2061ca34114d9751a336e33338fabd926f30aaa4c10162e7621c7f9f412cff2",
+      "programs_sqlite_hash": "3bf50deda3709f55687f469c6ac27d313859d5cd3ea1bc5112b7942e696c2567"
+    }
+  ],
   "34bccf30bea446ce0b30e532cb852c163cb7d50c": {
     "name": "nixos-27.05pre1146714.34bccf30bea4",
     "url": "/nixos/unstable-small/nixos-27.05pre1146714.34bccf30bea4/nixexprs.tar.xz",
     "nixexprs_hash": "8a5a8d671331d85a17ac9e5cc165a85cffbd58736fc57d13f6469cd9cfedf765",
     "programs_sqlite_hash": "064a8a657facf019033aaecc2c83a558f2d1c943b8d7e6bd1b4c4af9ec5572c4"
+  },
+  "728ba4f035f245004ae6c049e87f1add03fb1d1e": {
+    "name": "nixos-27.05pre1146754.728ba4f035f2",
+    "url": "/nixos/unstable-small/nixos-27.05pre1146754.728ba4f035f2/nixexprs.tar.xz",
+    "nixexprs_hash": "681f2d990487e1abd1a9f3c38efe22866d69c142b6735869e4e6e1c565439cc3",
+    "programs_sqlite_hash": "62f9ddf491b8c6f9d32b33cff4953e6725bd9936cbab17886c9e43bdcf814f04"
   }
 }
