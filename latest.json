@@ -42,21 +42,21 @@
     "programs_sqlite_hash": "3c1dcc07294ef2a6d6b7d47d9d2f4e6768708d6086c1dbccad6df1a5f6b65e79"
   },
   "26.05": {
-    "name": "nixos-26.05.16219.d2459b10f99a",
-    "url": "/nixos/26.05-small/nixos-26.05.16219.d2459b10f99a/nixexprs.tar.xz",
-    "nixexprs_hash": "31d06658d62a3b90096c704cddf440aa2f7c29f115e2f81a4d0b11e65ef722c0",
-    "programs_sqlite_hash": "d46091f18cde99cf3f698f31739b8198cd3e56831cd9321610240a8c0188c524"
+    "name": "nixos-26.05.16221.24e08188124a",
+    "url": "/nixos/26.05-small/nixos-26.05.16221.24e08188124a/nixexprs.tar.xz",
+    "nixexprs_hash": "82b79d0c610cf97d3a275d0cfbbae85f4c2f968c95ccb334767d10f66953a107",
+    "programs_sqlite_hash": "7c25c289223aef5c1f569add4a7cb6aee28eab07263274720d8be4f96aa9c646"
   },
   "26.11": {
-    "name": "nixos-26.11.3347.e269cbe52530",
-    "url": "/nixos/26.11-small/nixos-26.11.3347.e269cbe52530/nixexprs.tar.xz",
-    "nixexprs_hash": "e28ead940ac72b1fd8f98bef4dc31a376c4ab4a11abde2b26690f8b1c9c742c5",
-    "programs_sqlite_hash": "47545ae0944a270909f9c6e12e1430265cb44fb598a54e5c6e22865683a5aad8"
+    "name": "nixos-26.11.3383.80eb0ce91dc1",
+    "url": "/nixos/26.11-small/nixos-26.11.3383.80eb0ce91dc1/nixexprs.tar.xz",
+    "nixexprs_hash": "a254d5833590b5c6bbd88219f642ba05a00d888155516f6563b193d32698b9d5",
+    "programs_sqlite_hash": "71a4d66a23a883a5352a3e70029632df686faba9a8ddb4502047fc5038d81887"
   },
   "27.05": {
-    "name": "nixos-27.05pre1147353.41313869bff0",
-    "url": "/nixos/unstable-small/nixos-27.05pre1147353.41313869bff0/nixexprs.tar.xz",
-    "nixexprs_hash": "cfb61a7aa8318ecdab835ee94f17837267ff89370f119e6b691287d9f8432e58",
-    "programs_sqlite_hash": "d83252d4acfe4704de41c76eabf35a08538c9a2989940b443bbca69fec6bc9a5"
+    "name": "nixos-27.05pre1147735.ffe81c1c3387",
+    "url": "/nixos/unstable-small/nixos-27.05pre1147735.ffe81c1c3387/nixexprs.tar.xz",
+    "nixexprs_hash": "227e2fc2fde054124f0aad1601f8c625bb9a9e0eb89c168b4b74d117d3360942",
+    "programs_sqlite_hash": "123580e1f300720370ba70ebd648e06322e8b540511a19a15fb5457708654662"
   }
 }
