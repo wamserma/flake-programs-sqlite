@@ -42,10 +42,10 @@
     "programs_sqlite_hash": "3c1dcc07294ef2a6d6b7d47d9d2f4e6768708d6086c1dbccad6df1a5f6b65e79"
   },
   "26.05": {
-    "name": "nixos-26.05.16239.07f2baf5255b",
-    "url": "/nixos/26.05-small/nixos-26.05.16239.07f2baf5255b/nixexprs.tar.xz",
-    "nixexprs_hash": "e2ab9c31fd6e84e91808f24ce89155eee5151fecffd2e61de97e3a68457bd3bf",
-    "programs_sqlite_hash": "e303b722248415f5dec6bec0a0051138abd18d2d22e751b81d62827ddfea93b8"
+    "name": "nixos-26.05.16247.068bce4b8e96",
+    "url": "/nixos/26.05-small/nixos-26.05.16247.068bce4b8e96/nixexprs.tar.xz",
+    "nixexprs_hash": "4dd05476560decb8ef4b261d831565576ed89f93bef6e2f2f47a74848170eaf7",
+    "programs_sqlite_hash": "21ae6c582e7d95eac6dd1676451b788af93b6b38401269c4c2ee563cb946c702"
   },
   "26.11": {
     "name": "nixos-26.11.3468.a70507a5bf7d",
@@ -54,9 +54,9 @@
     "programs_sqlite_hash": "182a64851a9a7c9442b994c85b0082462f61415c47ef0d18610cad80ace4cd87"
   },
   "27.05": {
-    "name": "nixos-27.05pre1148023.fecad1098bce",
-    "url": "/nixos/unstable-small/nixos-27.05pre1148023.fecad1098bce/nixexprs.tar.xz",
-    "nixexprs_hash": "6b1807b1587d5cae5fc08adf4a99b8a15eb80a10f2a5187ebf7be6b341306aeb",
-    "programs_sqlite_hash": "3aafcc414e6714aee2c4780234fdf1305d2ae7f59b544287b3f391f9c3cc150c"
+    "name": "nixos-27.05pre1148117.8afdcc0a4295",
+    "url": "/nixos/unstable-small/nixos-27.05pre1148117.8afdcc0a4295/nixexprs.tar.xz",
+    "nixexprs_hash": "557845898f18dddc60fe819c64787e1bb92f34dcded47f7760aab78dc1e065d3",
+    "programs_sqlite_hash": "de5fb68c68f697cf75fead3347719e60f4b94fac7c98faeefcb331ce406575d5"
   }
 }
