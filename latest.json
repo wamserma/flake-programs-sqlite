@@ -48,15 +48,15 @@
     "programs_sqlite_hash": "21ae6c582e7d95eac6dd1676451b788af93b6b38401269c4c2ee563cb946c702"
   },
   "26.11": {
-    "name": "nixos-26.11.3468.a70507a5bf7d",
-    "url": "/nixos/26.11-small/nixos-26.11.3468.a70507a5bf7d/nixexprs.tar.xz",
-    "nixexprs_hash": "b9f0fce7c6550637cd12f116e542793bcef934e21403252474f05ebcd2327335",
-    "programs_sqlite_hash": "182a64851a9a7c9442b994c85b0082462f61415c47ef0d18610cad80ace4cd87"
+    "name": "nixos-26.11.3599.ad135c11eae9",
+    "url": "/nixos/26.11-small/nixos-26.11.3599.ad135c11eae9/nixexprs.tar.xz",
+    "nixexprs_hash": "ddf921273b37db400d1cd33cff0db85ee116615f133995f3bee878bf716bfa00",
+    "programs_sqlite_hash": "adfedcd8f2bc5f6d37a3370fe3bdceed91293a9c4bf3cb209956952186a9ec74"
   },
   "27.05": {
-    "name": "nixos-27.05pre1148568.4365aeb21ac2",
-    "url": "/nixos/unstable-small/nixos-27.05pre1148568.4365aeb21ac2/nixexprs.tar.xz",
-    "nixexprs_hash": "d6ab7add38e242cb0f53b3a3d08e9bfd91dffebd14b240b181c051a6e84cffbd",
-    "programs_sqlite_hash": "c5833a9f7e06ede0a635c0a967c7966c035b14c1bf0f570dc16ac58dd2b68f47"
+    "name": "nixos-27.05pre1151005.6303457f2fb1",
+    "url": "/nixos/unstable-small/nixos-27.05pre1151005.6303457f2fb1/nixexprs.tar.xz",
+    "nixexprs_hash": "1405fe443a6697ff5ec3bc024cd317ffd52742c5f01dd4a59fb33b4ca43eb608",
+    "programs_sqlite_hash": "a0964eef07083c3858f6819892382bfe4b74233ab3f32362cc72bed6b802389c"
   }
 }
