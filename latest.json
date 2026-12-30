@@ -42,21 +42,21 @@
     "programs_sqlite_hash": "3c1dcc07294ef2a6d6b7d47d9d2f4e6768708d6086c1dbccad6df1a5f6b65e79"
   },
   "26.05": {
-    "name": "nixos-26.05.16333.958935c92c39",
-    "url": "/nixos/26.05-small/nixos-26.05.16333.958935c92c39/nixexprs.tar.xz",
-    "nixexprs_hash": "ec9406a841718694640d48a1d686faa0eb4f941035dd3b657b7c046a753a6e6a",
-    "programs_sqlite_hash": "a6334fc7db4e1ce2ac0549f0e072b706a867834e89f9a26469010806e4fcae67"
+    "name": "nixos-26.05.16337.a83b3e1a8089",
+    "url": "/nixos/26.05-small/nixos-26.05.16337.a83b3e1a8089/nixexprs.tar.xz",
+    "nixexprs_hash": "94c72a543d8f43f9b2861c9bd5f9d5935a8eafe3e5770d862f1393d147e11421",
+    "programs_sqlite_hash": "d352be784af379bec4840036e9d3b8c4cb964ee9e7a55455928c1fa01768b3ae"
   },
   "26.11": {
-    "name": "nixos-26.11.3992.d6021a903496",
-    "url": "/nixos/26.11-small/nixos-26.11.3992.d6021a903496/nixexprs.tar.xz",
-    "nixexprs_hash": "b35bb168c0baf137bfca00a4328939cd754b6386c94c36a8527b190b25e03636",
-    "programs_sqlite_hash": "86ca07f337d5423e31a7edbe20b06992dabc82961c1c7eada443ccd2e6e2089b"
+    "name": "nixos-26.11.3996.02a9f7a576ed",
+    "url": "/nixos/26.11/nixos-26.11.3996.02a9f7a576ed/nixexprs.tar.xz",
+    "nixexprs_hash": "a106a201983e7e83fcd49c328a02bf91322d130659d337860b52a619d2b2220b",
+    "programs_sqlite_hash": "3445df189f1c687a24d0f8ce34e9c53522e84381c80edf4f01b6481d317a0eee"
   },
   "27.05": {
-    "name": "nixos-27.05pre1155442.c844c7349079",
-    "url": "/nixos/unstable-small/nixos-27.05pre1155442.c844c7349079/nixexprs.tar.xz",
-    "nixexprs_hash": "724dc87c5339e3826ebbed7d26844b1356c8745f559f4dcef594d3501697881b",
-    "programs_sqlite_hash": "65a6a8f6470b784e9516ff1e1f2e64dd9d7532fc0c6d3e6cfcbc9c3f50eb91d2"
+    "name": "nixos-27.05pre1155683.b81e9f8b143b",
+    "url": "/nixos/unstable-small/nixos-27.05pre1155683.b81e9f8b143b/nixexprs.tar.xz",
+    "nixexprs_hash": "78a3d4572693527a1c59fb6d5730134a32ee15ddbec353fb9197b4c2c0305ee0",
+    "programs_sqlite_hash": "9c193311de6257c5866f8becca49024bdd524e84fc9a41a47e7ff9c559a81c59"
   }
 }
