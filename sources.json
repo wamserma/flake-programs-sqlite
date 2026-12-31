@@ -37607,16 +37607,30 @@
     "nixexprs_hash": "f6f0c6d533aa43cef22541a0d61279ed9c6bff06060a25d0f6509e342a8e5003",
     "programs_sqlite_hash": "44a87976712ed70f4cd7848755b52ef9758caf4a76a3a1348a329d09d870097a"
   },
-  "2709090f5307336e6701fbf51eec560a40a57d48": {
-    "name": "nixos-26.05.16339.2709090f5307",
-    "url": "/nixos/26.05/nixos-26.05.16339.2709090f5307/nixexprs.tar.xz",
-    "nixexprs_hash": "cfc3523202152b7ebc4eb4beb265eefb6103781766dcf4ce29565cb25012171c",
-    "programs_sqlite_hash": "ad5cd0453311b2d120cb68d829bcc6c775ea7ff87132fcadb62cb920acc8bed4"
-  },
+  "2709090f5307336e6701fbf51eec560a40a57d48": [
+    {
+      "name": "nixos-26.05.16339.2709090f5307",
+      "url": "/nixos/26.05/nixos-26.05.16339.2709090f5307/nixexprs.tar.xz",
+      "nixexprs_hash": "cfc3523202152b7ebc4eb4beb265eefb6103781766dcf4ce29565cb25012171c",
+      "programs_sqlite_hash": "ad5cd0453311b2d120cb68d829bcc6c775ea7ff87132fcadb62cb920acc8bed4"
+    },
+    {
+      "name": "nixos-26.05.16339.2709090f5307",
+      "url": "/nixos/26.05-small/nixos-26.05.16339.2709090f5307/nixexprs.tar.xz",
+      "nixexprs_hash": "539f31179439bd99d16bf1a37c972d39e6ae7111a87e3773cf3f249423e0d6a4",
+      "programs_sqlite_hash": "7d78d07cfbd175a991ad2523c7a009611a7a7c21791323d7c154d5cc197beccb"
+    }
+  ],
   "4b0c9d97a80e7f2b77b09b974e8c5786f2ad193e": {
     "name": "nixos-27.05pre1156106.4b0c9d97a80e",
     "url": "/nixos/unstable-small/nixos-27.05pre1156106.4b0c9d97a80e/nixexprs.tar.xz",
     "nixexprs_hash": "9ab6794b03051b42781cd9418a1c22580a79383273467632a8e31d7b030d8919",
     "programs_sqlite_hash": "d08e4c55ecbc3af44a792890b3e57cae73c15c3ce69f28dd0909651e7074597d"
+  },
+  "6d254c3056b08209951c2ce89dc0f1c5644146fd": {
+    "name": "nixos-26.11.4391.6d254c3056b0",
+    "url": "/nixos/26.11-small/nixos-26.11.4391.6d254c3056b0/nixexprs.tar.xz",
+    "nixexprs_hash": "3a5e61681d176f9addd737438abf2c018f99446ea082acf5278512d05b1d56ef",
+    "programs_sqlite_hash": "1660a44181d560e02baa265e9027f2dc3743036ff0c7055878f2a56c1cbc32b8"
   }
 }
