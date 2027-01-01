@@ -37650,5 +37650,11 @@
     "url": "/nixos/26.11-small/nixos-26.11.4439.247c8cfac27d/nixexprs.tar.xz",
     "nixexprs_hash": "394083480b456b53541aaecc03518f493b921b4001f374bf20d6bae89a8cd576",
     "programs_sqlite_hash": "4c85195b9c616c9a379b8b52c4a8473775a52d3f0c1b530a619a69475a55f3a3"
+  },
+  "11059ad89cac3bcc4be50a035eeceb52e0545eec": {
+    "name": "nixos-27.05pre1156132.11059ad89cac",
+    "url": "/nixos/unstable/nixos-27.05pre1156132.11059ad89cac/nixexprs.tar.xz",
+    "nixexprs_hash": "d74d7d3bb72183efa8543750974b85647a362b00a64692bf09cf7fdaa9be283e",
+    "programs_sqlite_hash": "6ba20d7c68c80be93b7a26f937a75453cab16a37ed6adb954439e1e30d4cf95b"
   }
 }
